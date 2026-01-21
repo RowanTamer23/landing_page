@@ -1,0 +1,106 @@
+.customerDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background: linear-gradient(to bottom left, #67C3F3, #5A98F2);
+    height: 400px;
+    width: 1100px;
+    border-radius: 24px;
+    margin-top: 115px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-evenly; */
+    gap: 50px;
+    align-items: center;
+    color: white;
+}
+.container h2{
+    padding-top: 50px;
+}
+.container hr{
+    width: 56px;
+    height: 2px;
+    border: none;
+    background-color: white;
+}
+.container>img{
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 2;
+    height: 100px;
+}
+.contentTxt{
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 80px;
+    margin-left: 90px;
+}
+.contentTxt>p{
+    font-weight: lighter;
+    width: 400px;
+    font-size: 19px;
+    margin-right: 50px;
+    text-align: left;}
+
+.cardMan{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    align-items: center;
+    width: fit-content;
+
+}
+.ManDeets{
+    text-align: left;
+    width: 160px;
+    margin: 0 0 0 20px;
+}
+.ManDeets h3{
+    text-align: left;
+    margin: 0;
+}
+.ManDeets p{
+    text-align: left;
+    margin: 0;
+    font-weight: lighter;
+}
+.cardMan>img{
+    height: 140px;
+    border-radius: 50%;
+}
+.backDotsN{
+    position: absolute;
+    left: 125px;
+    top: 3270px;
+    z-index: -1;
+}
+.backDotsN>img{
+    height: 100px;
+}
+.dotsNews{
+    position: absolute;
+    right: -50px;
+    top: -15px;
+    height: 200px;
+    z-index: 1;
+}
+.dotsNews>img{
+    height: 120px;
+}
+.newsArrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+}
+.newsArrow>img{
+    width: 336px;
+
+}

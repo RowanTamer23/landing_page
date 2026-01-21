@@ -1,0 +1,115 @@
+.ourServices{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.ourServices hr{
+    width: 56px;
+    height: 2px;
+    font-size: 32px;
+    border: none;
+    margin: 0;
+    font-weight: 700;
+    color: #000000;
+    background-color: #000000;
+}
+.ourServices h2{
+    font-size: 32px;
+    font-weight: 700;
+    color: #1F1534;
+}
+.ourServices p{
+    font-size: 18px;
+    font-weight: 300;
+    color: #7D7987;
+    text-align: center;
+    line-height: 30px;
+    max-width: 952px;
+    margin-top: 20px;
+}
+
+.bgDots{
+    position: absolute;
+    top: 1234px;
+    left: 1200px;
+    z-index: -1;
+    height: 115px;
+    opacity: 0.5;
+}
+
+.bgimg{
+    position: absolute;
+    top: 690px;
+    left: -40px;
+    z-index: -1;
+    height: 900px;
+
+}
+
+.servicesCard{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 60px;
+}
+.card{
+    background-color: #FFFFFF;
+    width: 350px;
+    height: 354px;
+    border-radius: 20px;
+padding: auto;
+    box-shadow: 0 10px 40px #E5E9F666;
+
+}
+.card>img{
+    height: 90px;
+    margin: 40px;
+
+}
+.row1, .row2 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px;
+    /* elevation: 10; */
+}
+.row1 h3, .row2 h3  {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000000;
+    margin: 0 0 10px 40px;
+    align-items: start;
+}
+
+.row1 p, .row2 p {
+    font-size: 16px;
+    font-weight: 300;
+    color: #7D7987;
+    text-align: start;
+    line-height: 28px;
+    margin: 0 40px;
+}
+.learnMoreBtn{
+    margin-top: 30px;
+    background-color: transparent;
+    border: 1.4px solid #458FF6;
+    color: #458FF6;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 16px;
+    width: 150px;
+    font-weight: 600;
+}
+.learnMoreBtn:hover{
+    margin-top: 30px;
+    background-color: #458FF6;
+    border: 1.4px solid #458FF6;
+    color: white;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 16px;
+    width: 150px;
+    font-weight: 600;
+}
